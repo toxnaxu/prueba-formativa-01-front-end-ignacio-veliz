@@ -1,7 +1,13 @@
 A) HTML:
+    I)
         1) Prompt: "Crea una estructura básica HTML, para un torneo de apex legends llamado "Copa Apex". Debe tener un header, sección principal describiendo el evento, y una sección que muestra los requisitos para participar."
         2) Propósito: Crear la estructura inicial para la página.
         3) Utilidad: Muy util.
+        
+    II)
+        1) Prompt: "Agrega una sección nueva con los "Premios" del torneo en una lista, y abajo pon un formulario de inscripcion basica que pida nombre, correo y nombre del equipo".
+        2) Propósito: "Añadir más información a la página".
+        3) Utilidad: Util.
 
 B) CSS:
         1) Prompt: "Para el archivo index.html, usa colores oscuros (fondos grises oscuros y negros) con detalles y bonotes en rojo brillante. Aplica Flexbox para alinear bien el header y las secciones. Usa una fuente atractiva, margenes y paddings y un efecto hover".
