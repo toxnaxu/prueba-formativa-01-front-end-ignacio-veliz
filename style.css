@@ -111,6 +111,49 @@ section li {
   margin-bottom: 12px;
 }
 
+#premios .award-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.award-card {
+  padding: 20px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.award-card:hover,
+.award-card:focus-within {
+  transform: translateY(-5px) scale(1.02);
+  background: rgba(255, 46, 46, 0.12);
+  box-shadow: 0 20px 40px rgba(255, 46, 46, 0.24);
+}
+
+.award-rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 46, 46, 0.18);
+  color: #ffdad2;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+}
+
+.award-card p {
+  margin: 18px 0 0;
+  color: #e7ebf0;
+  line-height: 1.75;
+}
+
 #inscripcion form {
   display: grid;
   gap: 16px;

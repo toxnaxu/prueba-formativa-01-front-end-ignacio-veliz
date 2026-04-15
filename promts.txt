@@ -10,6 +10,17 @@ A) HTML:
         3) Utilidad: Util.
 
 B) CSS:
+    I)
         1) Prompt: "Para el archivo index.html, usa colores oscuros (fondos grises oscuros y negros) con detalles y bonotes en rojo brillante. Aplica Flexbox para alinear bien el header y las secciones. Usa una fuente atractiva, margenes y paddings y un efecto hover".
-        2) Proposito: Hacer el sitio web más atractivo para los participantes.
+        2) Propósito: Hacer el sitio web más atractivo para los participantes.
         3) Utilidad: Muy util.
+    
+    II)
+        1) Prompt: "Necesito adaptar la página a smartphones".
+        2) Propósito: Los usuarios deben poder acceder y navegar por la página de manera comoda desde sus celulares.
+        3) Utilidad: Util.
+
+    III)
+        1) Prompt: "Necesito que la sección de "Premios" se transforme en tarjetas informativas. También, agregales animación suave para que se agranden un poco o cambien de color cuando el usuario pase el mouse por encima".
+        2) Propósito: Añadir mejoras visuales con tarjetas y animaciones.
+        3) Utilidad: Util.
